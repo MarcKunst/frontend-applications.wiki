@@ -1,0 +1,1 @@
+Op de tweede dag hebben we een introductie gekregen van SPARQL
