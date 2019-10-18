@@ -1,10 +1,8 @@
   1. [Home](./Home)
   2. [Concept](./Concept)
   3. [Angular tutorial](./Angular-tutorial)
-
-  4.1 [SPARQL introductie](./SPARQL-introductie)
-
-  4.2 [Eigen data verzamelen met SPARQL](./Eigen-data-verzamelen-met-SPARQL)
+  5. [SPARQL introductie](./SPARQL-introductie)
+  6. [Eigen data verzamelen met SPARQL](./Eigen-data-verzamelen-met-SPARQL)
   
 
 
