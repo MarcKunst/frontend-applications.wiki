@@ -1,1 +1,0 @@
-Hier schrijf ik over het ontwikkelen van mijn concept
