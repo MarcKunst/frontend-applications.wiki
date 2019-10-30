@@ -3,6 +3,9 @@
   3. [Angular tutorial](./Angular-tutorial)
   5. [SPARQL introductie](./SPARQL-introductie)
   6. [Eigen data verzamelen met SPARQL](./Eigen-data-verzamelen-met-SPARQL)
+  7. [Angular reflectie](./Angular-reflectie)
+
+
   
 
 
