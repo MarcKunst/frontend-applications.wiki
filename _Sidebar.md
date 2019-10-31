@@ -2,7 +2,7 @@
   2. [(week 1)Concept](./Concept)
   3. [(week 1) Angular tutorial](./Angular-tutorial)
   4. [(week 1) SCSS research](./(week-1)-SCSS-research)
-  5. [(week 1) Typescript-onderzoek](./(week-1)-Typescript-onderzoek)
+  5. [(week 1) Typescript-onderzoek](./Typescript-onderzoek)
   6. [(week 1) SPARQL introductie](./SPARQL-introductie)
   7. [(week 2) Correcte data verzamelen met SPARQL](./(week-2)-Correcte-data-verzamelen-met-SPARQL)
   8. [(week 2) Angular reflectie](./Angular-reflectie)
