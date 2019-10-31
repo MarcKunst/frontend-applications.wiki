@@ -1,5 +1,3 @@
-# SPARQL introductie
-
 Op de tweede dag van de tech-track hebben we een introductie gekregen van [SPARQL](https://nl.wikipedia.org/wiki/SPARQL). SPARQL is een query language die wij de komende weken gaan gebruiken om data op te halen uit de database van de musea. Deze introductie bestond uit een uitgebreid college over de taal. Tijdens het college werd live voorbeelden gegeven van de verschillende opties. Naast het college hebben we ook een link gekregen naar een site waar voorbeelden staan.
 
 Ik ben na het college met de voorbeelden aan de slag gegaan om te kijken of ik mijn data kon ophalen. Ik heb gekeken naar de verschillende manieren om data op te halen maar de meest voor de hand liggende manier was geen optie. Ik wil namelijk mijn data ophalen door middel van een zoekterm. En wil dan in ieder data object controleren of dit woord voorkomt in het object. 
