@@ -2,7 +2,7 @@
   2. [Concept](./Concept)
   3. [Angular tutorial](./Angular-tutorial)
   4. [SPARQL introductie](./SPARQL-introductie)
-  5. [Eigen data verzamelen met SPARQL](./Eigen-data-verzamelen-met-SPARQL)
+  5. [(week 2) Correcte data verzamelen met SPARQL](./(week-2)-Correcte-data-verzamelen-met-SPARQL)
   6. [Angular reflectie](./Angular-reflectie)
   
 
