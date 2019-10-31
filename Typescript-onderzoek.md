@@ -1,5 +1,3 @@
-![ts](https://user-images.githubusercontent.com/45428822/67986645-c925c600-fc2b-11e9-9d4a-b3ab80d10fdb.png)
-
 Toen ik wist dat ik Angular zou gaan gebruiken zei iedereen tegen mij: Veel succes met Typescript. Dit maakte mij zowel zenuwachtig als nieuwsgierig. Ik ben daarom eerst maar wat informatie gaan opzoeken over Typescript zodat ik weet wat me te wachten staan.
 
 Wat ik uit het onderzoek heb begrepen is dat Typescript een super set is van Javascript. Javascript is heel vergevende taal en geeft niet direct een error wanneer de code niet 100% correct wordt geschreven. Typescript is veel minder vergevend op zit soort fouten. In typescript moet van iedere value aangegeven worden welk type de value heeft. Deze strikte vorm van code schrijven helpt te voorkomen dat je soms niet weet waarom de browser een error geeft. Typescript geeft snel aan wanneer er iets niet goed wordt geschreven en waarom dat niet goed is. 
